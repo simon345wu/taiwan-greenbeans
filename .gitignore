@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# SQLite 暫存檔（資料庫本體 greenbeans.db 仍會備份）
+*.db-shm
+*.db-wal
+*.db-journal
+
+# OS / 編輯器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 環境變數
+.env
